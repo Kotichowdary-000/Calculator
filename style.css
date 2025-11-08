@@ -1,0 +1,40 @@
+body {
+  display: grid;
+  grid-template-columns: repeat(4, 70px);
+  justify-content: center;
+  gap: 8px;
+  padding: 40px;
+  font-family: Arial, sans-serif;
+  background: #f3f3f3;
+}
+
+.Container {
+  grid-column: span 4;
+  height: 60px;
+  background: #000;
+  color: #fff;
+  font-size: 26px;
+  padding: 10px;
+  text-align: right;
+  border-radius: 6px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+button {
+  width: 70px;
+  height: 70px;
+  font-size: 22px;
+  border: none;
+  border-radius: 6px;
+  background: #444;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:hover { transform: scale(1.03); }
+button:active { transform: scale(0.99); }
+
+button.special { background: #c0392b; } /* for AC or = if you want to style differently */
