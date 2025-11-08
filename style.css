@@ -5,14 +5,14 @@ body {
   gap: 8px;
   padding: 40px;
   font-family: Arial, sans-serif;
-  background: #f3f3f3;
+  background: #1a083e;
 }
 
 .Container {
   grid-column: span 4;
   height: 60px;
-  background: #000;
-  color: #fff;
+  background: #ffffff;
+  color: #000000;
   font-size: 26px;
   padding: 10px;
   text-align: right;
@@ -29,7 +29,7 @@ button {
   font-size: 22px;
   border: none;
   border-radius: 6px;
-  background: #444;
+  background: #000000;
   color: #fff;
   cursor: pointer;
 }
